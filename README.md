@@ -1,0 +1,21 @@
+# Intelligent Content Analyzer
+
+Phase 1 establishes the project structure and a minimal runnable Streamlit application.
+
+## Setup
+
+```powershell
+cd intelligent-content-analyzer
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Copy `.env.example` to `.env` and replace the example database URL when PostgreSQL is configured.
+
+## Run
+
+```powershell
+streamlit run app.py
+```
