@@ -1,6 +1,7 @@
 # Intelligent Content Analyzer
 
-Phase 1 establishes the project structure and a minimal runnable Streamlit application.
+Phase 2 establishes the project structure, navigation, and initial dashboard. Analysis,
+document processing, database storage, and history features are added in later phases.
 
 ## Setup
 
