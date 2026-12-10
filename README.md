@@ -19,3 +19,8 @@ Copy `.env.example` to `.env` and replace the example database URL when PostgreS
 ```powershell
 streamlit run app.py
 ```
+
+## Deploy to Vercel
+
+`app.py` exports the Streamlit ASGI application for Vercel's Python runtime.
+The Streamlit interface itself is defined in `streamlit_app.py`.
